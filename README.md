@@ -43,13 +43,10 @@ Whether you're prepping for your first hackathon, building a practice set, or ju
 | BUET CSE Fest Hackathon | BUET | 2026 | Archived PDF + source links | [`BUET-Hackathon-2026`](hackathons/BUET-Hackathon-2026/) |
 | BUP CSE Fest Hackathon | BUP | 2026 | Partial archive | [`BUP-Hackathon-2026`](hackathons/BUP-Hackathon-2026/) |
 | CUET Micro-Ops Hackathon | CUET | 2025 | Partial archive | [`CUET-MicroOps-2025`](hackathons/CUET-MicroOps-2025/) |
-| DUET CSE Carnival — AI Hackathon | DUET | 2026 | Event source; task pending | [`DUET-AI-Hackathon-2026`](hackathons/DUET-AI-Hackathon-2026/) |
 | Decode December — Decodify | Forkship / HackZar | 2026 | Original source links | [`Decode-December-2026`](hackathons/Decode-December-2026/) |
 | IUT IT Fest — Agentic AI Hackathon | IUT | 2026 | Partial archive | [`IUT-IT-Fest-2026`](hackathons/IUT-IT-Fest-2026/) |
 | IUT Techathon Nationals & Rover Summit | IUT | 2026 | Archived PDFs; correction pending | [`IUT-Techathon-2026`](hackathons/IUT-Techathon-2026/) |
-| NeuraHack | North South University / NSUCEC | 2026 | Challenge summaries | [`NSU-NeuraHack-2026`](hackathons/NSU-NeuraHack-2026/) |
 | PSTU IT Carnival — National Hackathon | PSTU | 2026 | Partial archive | [`PSTU-IT-Carnival-2026`](hackathons/PSTU-IT-Carnival-2026/) |
-| IBM Qiskit Hackathon – Bangladesh | Qiskit User Group Bangladesh / BRAC University | 2026 | Challenge summaries + source | [`IBM-Qiskit-Hackathon-Bangladesh-2026`](hackathons/IBM-Qiskit-Hackathon-Bangladesh-2026/) |
 | SUST CSE Carnival — Codex Community Hackathon | SUST | 2026 | Archived problems and rubric | [`SUST-Hackathon-2026`](hackathons/SUST-Hackathon-2026/) |
 
 **Material status:** archived files are stored in the repository; source links point to organizer-hosted resources; summaries and partial archives indicate materials still needed. The index does not imply that every round is available.
