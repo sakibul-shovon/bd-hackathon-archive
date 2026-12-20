@@ -62,7 +62,7 @@ This archive only exists because people share what they have. Got a problem set 
 ## Hall of Fame
 
 <!-- CONTRIBUTORS:START -->
-- [@sakibul-shovon](https://github.com/sakibul-shovon) — Maintainer · [PR #4](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/4)
+- [@sakibul-shovon](https://github.com/sakibul-shovon) — Maintainer · [PR #4](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/4), [PR #5](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/5)
 - [@hossainrasel1042](https://github.com/hossainrasel1042) — [PR #1](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/1)
 - [@saifshahriar](https://github.com/saifshahriar) — [PR #2](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/2)
 <!-- CONTRIBUTORS:END -->
