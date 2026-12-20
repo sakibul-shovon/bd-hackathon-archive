@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Regenerate the README's human contributor list from GitHub."""
+"""Regenerate the README's human contributor avatar gallery from GitHub."""
 import json
+from html import escape
 import os
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 START = "<!-- CONTRIBUTORS:START -->"
@@ -50,17 +52,25 @@ def list_pages(repo, endpoint, query, token):
 
 def collect(contributors, pulls):
     people = {}
+
+    def remember(user, login):
+        record = people.setdefault(login.casefold(), {"login": login, "id": None, "prs": []})
+        user_id = user.get("id")
+        if type(user_id) is int and user_id > 0:
+            record["id"] = user_id
+        return record
+
     for entry in contributors:
         login = human_login(entry)
         if login:
-            people.setdefault(login.casefold(), {"login": login, "prs": []})
+            remember(entry, login)
     for pr in pulls:
         if not pr.get("merged_at"):
             continue
         login = human_login(pr.get("user"))
         number = pr.get("number")
         if login and isinstance(number, int) and number > 0:
-            record = people.setdefault(login.casefold(), {"login": login, "prs": []})
+            record = remember(pr["user"], login)
             record["prs"].append(number)
     return people
 
@@ -69,29 +79,60 @@ def badge(count):
     return f"[![Human contributors](https://img.shields.io/badge/human_contributors-{count}-blue?style=flat-square)](#hall-of-fame)"
 
 
+def avatar(login, user_id):
+    # GitHub sanitizes CSS border-radius in README HTML. Use a PNG circle mask
+    # on the public profile image, so the circle works in light and dark mode.
+    source = (
+        f"https://avatars.githubusercontent.com/u/{user_id}?v=4"
+        if type(user_id) is int and user_id > 0
+        else f"https://github.com/{login}.png"
+    )
+    query = urlencode({
+        "url": source, "w": 160, "h": 160, "fit": "cover",
+        "mask": "circle", "output": "png",
+    })
+    return escape("https://wsrv.nl/?" + query, quote=True)
+
+
 def render(readme, repo, people):
     if readme.count(START) != 1 or readme.count(END) != 1:
         raise RuntimeError("README contributor markers missing or duplicated")
     before, remainder = readme.split(START)
     previous, after = remainder.split(END)
     owner = repo.split("/")[0].casefold()
-    rows = []
+    if not people:
+        raise RuntimeError("No human contributors returned; refusing to erase the list")
+    cards = []
     for key, person in sorted(people.items(), key=lambda pair: (pair[0] != owner, pair[0])):
         login = person["login"]
-        row = f"- [@{login}](https://github.com/{login})"
-        labels = []
-        if key == owner:
-            labels.append("Maintainer")
+        profile = f"https://github.com/{login}"
+        label = escape(login)
+        src = avatar(login, person.get("id"))
+        role = "Maintainer" if key == owner else "Contributor"
         prs = sorted(set(person["prs"]))
+        detail = role
         if prs:
-            labels.append(", ".join(f"[PR #{n}](https://github.com/{repo}/pull/{n})" for n in prs))
-        if labels:
-            row += " — " + " · ".join(labels)
-        rows.append(row)
-    if not rows:
-        raise RuntimeError("No human contributors returned; refusing to erase the list")
-    output = before + START + "\n" + "\n".join(rows) + "\n" + END + after
-    output, count = BADGE.subn(lambda _: badge(len(rows)), output)
+            if len(prs) == 1:
+                pr_url = f"https://github.com/{repo}/pull/{prs[0]}"
+            else:
+                pr_url = f"https://github.com/{repo}/pulls?" + urlencode({
+                    "q": f"is:pr is:merged author:{login}"
+                })
+            pr_label = f"{len(prs)} merged PR" + ("s" if len(prs) != 1 else "")
+            detail += f' · <a href="{escape(pr_url, quote=True)}">{pr_label}</a>'
+        cards.append(
+            f'    <td align="center" width="164">\n'
+            f'      <a href="{profile}"><img src="{src}" width="80" height="80" alt="{label}"/></a><br/>\n'
+            f'      <a href="{profile}"><b>{label}</b></a><br/>\n'
+            f'      <sub>{detail}</sub>\n'
+            '    </td>'
+        )
+    gallery = ['<div align="center">', '<table>']
+    for offset in range(0, len(cards), 4):
+        gallery.extend(["  <tr>", *cards[offset:offset + 4], "  </tr>"])
+    gallery.extend(["</table>", "</div>"])
+    output = before + START + "\n\n" + "\n".join(gallery) + "\n\n" + END + after
+    output, count = BADGE.subn(lambda _: badge(len(cards)), output)
     if count != 1:
         raise RuntimeError("README human contributor badge missing or duplicated")
     return output

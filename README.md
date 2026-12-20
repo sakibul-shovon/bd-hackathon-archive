@@ -62,9 +62,29 @@ This archive only exists because people share what they have. Got a problem set 
 ## Hall of Fame
 
 <!-- CONTRIBUTORS:START -->
-- [@sakibul-shovon](https://github.com/sakibul-shovon) — Maintainer · [PR #4](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/4), [PR #5](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/5)
-- [@hossainrasel1042](https://github.com/hossainrasel1042) — [PR #1](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/1)
-- [@saifshahriar](https://github.com/saifshahriar) — [PR #2](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/2)
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="164">
+      <a href="https://github.com/sakibul-shovon"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114784022%3Fv%3D4&amp;w=160&amp;h=160&amp;fit=cover&amp;mask=circle&amp;output=png" width="80" height="80" alt="sakibul-shovon"/></a><br/>
+      <a href="https://github.com/sakibul-shovon"><b>sakibul-shovon</b></a><br/>
+      <sub>Maintainer · <a href="https://github.com/sakibul-shovon/bd-hackathon-archive/pulls?q=is%3Apr+is%3Amerged+author%3Asakibul-shovon">2 merged PRs</a></sub>
+    </td>
+    <td align="center" width="164">
+      <a href="https://github.com/hossainrasel1042"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109957323%3Fv%3D4&amp;w=160&amp;h=160&amp;fit=cover&amp;mask=circle&amp;output=png" width="80" height="80" alt="hossainrasel1042"/></a><br/>
+      <a href="https://github.com/hossainrasel1042"><b>hossainrasel1042</b></a><br/>
+      <sub>Contributor · <a href="https://github.com/sakibul-shovon/bd-hackathon-archive/pull/1">1 merged PR</a></sub>
+    </td>
+    <td align="center" width="164">
+      <a href="https://github.com/saifshahriar"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89329547%3Fv%3D4&amp;w=160&amp;h=160&amp;fit=cover&amp;mask=circle&amp;output=png" width="80" height="80" alt="saifshahriar"/></a><br/>
+      <a href="https://github.com/saifshahriar"><b>saifshahriar</b></a><br/>
+      <sub>Contributor · <a href="https://github.com/sakibul-shovon/bd-hackathon-archive/pull/2">1 merged PR</a></sub>
+    </td>
+  </tr>
+</table>
+</div>
+
 <!-- CONTRIBUTORS:END -->
 
 This list automatically syncs human contributors from repository commits and merged pull requests. Bot accounts are excluded.
