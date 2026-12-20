@@ -6,7 +6,7 @@
 
 [![Stars](https://img.shields.io/github/stars/sakibul-shovon/bd-hackathon-archive?style=flat-square)](https://github.com/sakibul-shovon/bd-hackathon-archive/stargazers)
 [![Forks](https://img.shields.io/github/forks/sakibul-shovon/bd-hackathon-archive?style=flat-square)](https://github.com/sakibul-shovon/bd-hackathon-archive/network/members)
-[![Contributors](https://img.shields.io/github/contributors/sakibul-shovon/bd-hackathon-archive?style=flat-square)](https://github.com/sakibul-shovon/bd-hackathon-archive/graphs/contributors)
+[![Human contributors](https://img.shields.io/badge/human_contributors-3-blue?style=flat-square)](#hall-of-fame)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](https://github.com/sakibul-shovon/bd-hackathon-archive/pulls)
 [![MIT License](https://img.shields.io/github/license/sakibul-shovon/bd-hackathon-archive?style=flat-square)](https://github.com/sakibul-shovon/bd-hackathon-archive/blob/main/LICENSE)
 
@@ -61,9 +61,16 @@ This archive only exists because people share what they have. Got a problem set 
 
 ## Hall of Fame
 
-- [@hossainrasel1042](https://github.com/hossainrasel1042) — BUET Hackathon 2024 final round problem statement
+<!-- CONTRIBUTORS:START -->
+- [@sakibul-shovon](https://github.com/sakibul-shovon) — Maintainer · [PR #4](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/4)
+- [@hossainrasel1042](https://github.com/hossainrasel1042) — [PR #1](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/1)
+- [@saifshahriar](https://github.com/saifshahriar) — [PR #2](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/2)
+<!-- CONTRIBUTORS:END -->
 
-Top contributors get featured in this section. Submit a PR and claim your spot.
+This list recognizes human contributors from repository commits and merged pull requests. Bot accounts are excluded.
+
+Submit a PR and claim your spot.
+
 
 ## License
 
