@@ -69,7 +69,7 @@ This archive only exists because people share what they have. Got a problem set 
     <td align="center" width="164">
       <a href="https://github.com/sakibul-shovon"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114784022%3Fv%3D4&amp;w=160&amp;h=160&amp;fit=cover&amp;mask=circle&amp;output=png" width="80" height="80" alt="sakibul-shovon"/></a><br/>
       <a href="https://github.com/sakibul-shovon"><b>sakibul-shovon</b></a><br/>
-      <sub>Maintainer · <a title="2 merged pull request(s)" href="https://github.com/sakibul-shovon/bd-hackathon-archive/pulls?q=is%3Apr+is%3Amerged+author%3Asakibul-shovon">2 PRs</a></sub>
+      <sub>Maintainer · <a title="3 merged pull request(s)" href="https://github.com/sakibul-shovon/bd-hackathon-archive/pulls?q=is%3Apr+is%3Amerged+author%3Asakibul-shovon">3 PRs</a></sub>
     </td>
     <td align="center" width="164">
       <a href="https://github.com/hossainrasel1042"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109957323%3Fv%3D4&amp;w=160&amp;h=160&amp;fit=cover&amp;mask=circle&amp;output=png" width="80" height="80" alt="hossainrasel1042"/></a><br/>
