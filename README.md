@@ -67,7 +67,7 @@ This archive only exists because people share what they have. Got a problem set 
 - [@saifshahriar](https://github.com/saifshahriar) — [PR #2](https://github.com/sakibul-shovon/bd-hackathon-archive/pull/2)
 <!-- CONTRIBUTORS:END -->
 
-This list recognizes human contributors from repository commits and merged pull requests. Bot accounts are excluded.
+This list automatically syncs human contributors from repository commits and merged pull requests. Bot accounts are excluded.
 
 Submit a PR and claim your spot.
 
