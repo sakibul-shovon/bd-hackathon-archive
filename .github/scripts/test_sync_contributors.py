@@ -26,7 +26,7 @@ class ContributorSyncTest(unittest.TestCase):
         template = badge(0) + "\n## Hall of Fame\n" + START + "\nold text\n" + END + "\nOther content\n"
         output = render(template, REPO, people)
         self.assertIn(badge(4), output)
-        self.assertIn("2 merged PRs", output)
+        self.assertIn(">2 PRs</a>", output)
         self.assertIn("author%3Asaifshahriar", output)
         self.assertIn("mask=circle", output)
         self.assertIn("output=png", output)

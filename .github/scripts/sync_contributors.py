@@ -118,8 +118,8 @@ def render(readme, repo, people):
                 pr_url = f"https://github.com/{repo}/pulls?" + urlencode({
                     "q": f"is:pr is:merged author:{login}"
                 })
-            pr_label = f"{len(prs)} merged PR" + ("s" if len(prs) != 1 else "")
-            detail += f' · <a href="{escape(pr_url, quote=True)}">{pr_label}</a>'
+            pr_label = f"{len(prs)} PR" + ("s" if len(prs) != 1 else "")
+            detail += f' · <a title="{len(prs)} merged pull request(s)" href="{escape(pr_url, quote=True)}">{pr_label}</a>'
         cards.append(
             f'    <td align="center" width="164">\n'
             f'      <a href="{profile}"><img src="{src}" width="80" height="80" alt="{label}"/></a><br/>\n'
