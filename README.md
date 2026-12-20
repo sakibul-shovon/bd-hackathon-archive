@@ -22,8 +22,8 @@
 - [Hackathon Index](#hackathon-index)
 - [How to Contribute](#how-to-contribute)
 - [Hall of Fame](#hall-of-fame)
-- [Takedown Requests](#takedown-requests)
 - [License](#license)
+- [Takedown Requests](#takedown-requests)
 
 ---
 
@@ -35,16 +35,23 @@ Whether you're prepping for your first hackathon, building a practice set, or ju
 
 ## Hackathon Index
 
-| Hackathon | Host University | Year | Folder |
-|---|---|---|---|
-| BUET Hackathon | BUET | 2026 | [`hackathons/BUET-Hackathon-2026/problems/`](hackathons/BUET-Hackathon-2026/problems/) |
-| SUST Hackathon | SUST | 2026 | [`hackathons/SUST-Hackathon-2026/problems/`](hackathons/SUST-Hackathon-2026/problems/) |
-| BUBT Hackathon | BUBT | 2025 | [`hackathons/BUBT-Hackathon-2025/problems/`](hackathons/BUBT-Hackathon-2025/problems/) |
-| CUET MicroOps Hackathon | CUET | 2025 | [`hackathons/CUET-MicroOps-2025/problems/`](hackathons/CUET-MicroOps-2025/problems/) |
-| PSTU IT Carnival Hackathon | PSTU | 2026 | [`hackathons/PSTU-IT-Carnival-2026/problems/`](hackathons/PSTU-IT-Carnival-2026/problems/) |
-| IUT IT Fest | IUT | 2026 | [`hackathons/IUT-IT-Fest-2026/problems/`](hackathons/IUT-IT-Fest-2026/problems/) |
-| IUT Techathon | IUT | 2026 | [`hackathons/IUT-Techathon-2026/problems/`](hackathons/IUT-Techathon-2026/problems/) |
-| BUET Hackathon | BUET | 2024 | [`hackathons/BUET-Hackathon-2024/problems/`](hackathons/BUET-Hackathon-2024/problems/) |
+| Hackathon | Host / Organizer | Year | Material status | Folder |
+|---|---|---|---|---|
+| AUST CSE Carnival 8.0 — AI Build Hackathon | AUST | 2026 | Archived + source links | [`AUST-AI-Build-Hackathon-2026`](hackathons/AUST-AI-Build-Hackathon-2026/) |
+| BUBT InnovateX Hackathon | BUBT | 2025 | Partial archive | [`BUBT-Hackathon-2025`](hackathons/BUBT-Hackathon-2025/) |
+| BUET Hackathon | BUET | 2024 | Archived PDF | [`BUET-Hackathon-2024`](hackathons/BUET-Hackathon-2024/) |
+| BUET CSE Fest Hackathon | BUET | 2026 | Archived PDF + source links | [`BUET-Hackathon-2026`](hackathons/BUET-Hackathon-2026/) |
+| BUP CSE Fest Hackathon | BUP | 2026 | Partial archive | [`BUP-Hackathon-2026`](hackathons/BUP-Hackathon-2026/) |
+| CUET Micro-Ops Hackathon | CUET | 2025 | Partial archive | [`CUET-MicroOps-2025`](hackathons/CUET-MicroOps-2025/) |
+| Decode December — Decodify | Forkship / HackZar | 2026 | Original source links | [`Decode-December-2026`](hackathons/Decode-December-2026/) |
+| IUT IT Fest — Agentic AI Hackathon | IUT | 2026 | Partial archive | [`IUT-IT-Fest-2026`](hackathons/IUT-IT-Fest-2026/) |
+| IUT Techathon Nationals & Rover Summit | IUT | 2026 | Archived PDFs; correction pending | [`IUT-Techathon-2026`](hackathons/IUT-Techathon-2026/) |
+| PSTU IT Carnival — National Hackathon | PSTU | 2026 | Partial archive | [`PSTU-IT-Carnival-2026`](hackathons/PSTU-IT-Carnival-2026/) |
+| SUST CSE Carnival — Codex Community Hackathon | SUST | 2026 | Archived problems and rubric | [`SUST-Hackathon-2026`](hackathons/SUST-Hackathon-2026/) |
+
+**Material status:** archived files are stored in the repository; source links point to organizer-hosted resources; summaries and partial archives indicate materials still needed. The index does not imply that every round is available.
+
+**Pending event:** RUET CSE Fest 2K27 — Byte City AI Hackathon. Add archival materials once the event concludes and public sharing is authorized.
 
 *Don't see a hackathon listed? [Add it](CONTRIBUTING.md#adding-a-new-hackathon-that-doesnt-exist-yet) — the archive grows with every contributor.*
 
@@ -57,6 +64,10 @@ This archive only exists because people share what they have. Got a problem set 
 - [@hossainrasel1042](https://github.com/hossainrasel1042) — BUET Hackathon 2024 final round problem statement
 
 Top contributors get featured in this section. Submit a PR and claim your spot.
+
+## License
+
+Repository-maintained documentation is covered by the [MIT License](LICENSE). Third-party problem statements, notebooks, starter code, images and datasets retain their original copyright and applicable license or permissions. Linking a source does not grant redistribution rights.
 
 ## Takedown Requests
 
