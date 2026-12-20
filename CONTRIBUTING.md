@@ -8,7 +8,7 @@ Anyone. Students, alumni, organizers, judges, participants, or someone who just 
 
 ## What can you contribute?
 
-- **Problem statement files** — PDFs, images (JPG/PNG), or supporting JSON (e.g. sample test cases) placed inside the correct `problems/` folder
+- **Problem statement files** — PDFs, images (JPG/PNG), licensed Markdown, or supporting JSON (e.g. sample test cases), and original licensed challenge notebooks (`.ipynb`) placed inside the correct `problems/` folder
 - **New hackathon folders** — if a hackathon isn't listed yet, add it
 - **Corrections** — fix wrong or outdated info in the main [README.md](README.md) table
 
@@ -16,7 +16,7 @@ Anyone. Students, alumni, organizers, judges, participants, or someone who just 
 
 1. **Fork** this repository.
 2. **Navigate** to the correct `hackathons/[hackathon-name]/problems/` folder for the event you're contributing to.
-3. **Drop your file(s) in** — PDF, JPG, PNG, or JSON only.
+3. **Drop your file(s) in** — PDF, JPG, PNG, Markdown, JSON or sanitized challenge notebooks (`.ipynb`) only.
 4. **Follow the file naming convention** (see below).
 5. **Submit a Pull Request** using the provided PR template.
 
@@ -43,7 +43,15 @@ If you know the problem's title, include it:
 2. If the folder is empty for now, add a `.gitkeep` file inside `problems/` so Git tracks it.
 3. Add a new row to the Hackathon Index table in the main [README.md](README.md).
 
-No per-hackathon README is needed — all hackathon metadata lives in the root README table. The one exception: if a problem set can't be redistributed directly (e.g. it only exists in someone else's private/external GitHub repo), add a short `README.md` inside that hackathon's folder summarizing the problem and linking back to the original source with credit — see [`hackathons/BUET-Hackathon-2026/README.md`](hackathons/BUET-Hackathon-2026/README.md) for an example.
+Use a short per-hackathon `README.md` to summarize available rounds and identify the original source, especially when materials are incomplete or cannot be redistributed. Label such entries accurately in the root index. See [`hackathons/BUET-Hackathon-2026/README.md`](hackathons/BUET-Hackathon-2026/README.md) for an example.
+
+## Permissions and provenance
+
+- Only mirror content you have permission to redistribute. Public visibility alone does not establish a license; link to the official public source instead when rights are unclear.
+- Credit the organizer or original author and preserve applicable license notices. Never apply the archive's MIT license to unrelated third-party content.
+- Do not publish participant-only invitations, registration IDs, passwords, API keys, private datasets, personal information, solution notebooks, or notebook outputs containing private data.
+- Do not publish restricted or current competition materials before authorized release. Mark incomplete entries clearly.
+- Check existing files before adding a duplicate; keep explicitly corrected versions alongside historical versions when that is useful, with clear version labels.
 
 ## Share your contribution
 
